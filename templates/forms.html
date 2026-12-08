@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+    
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{title}}</title>
+    <link rel="stylesheet" href="{% static 'css/mycheckbox.css'%}">
+    
+</head>
+
+<body>
+    <form action="{% url 'my-about-us' %}">
+        <div>
+            <label for="Firstname">First Name </label>&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="Firstname" name ="Testname">
+        </div>
+
+        <br><br>
+        <div>
+            <label for="lastname"> Last name</label>&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="text" id="lastname"name ="TestLastname">
+        </div>
+        <br><br>
+        <div>
+
+
+            <label for="email1">E-mail:</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="email" id="email1"name ="Testemail">
+        </div>
+        <br><br>
+        <div>
+            <label>DOB</label>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="date"name ="Testdate">
+        </div>
+        <br>
+
+
+        <div>
+            <input type="checkbox" id="agree">
+            <label for="agree">I agree to the terms</label>
+        </div>
+        <div>
+            <input type="submit" value="Save" class="btn">
+        </div>
+
+    </form>
+    <div>{{mydata}}</div>
+
+</body>
+
+</html>
